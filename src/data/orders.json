@@ -1,0 +1,82 @@
+[
+  {
+    "id": "T1_1701234567890",
+    "tableNumber": "T1",
+    "status": "preparing",
+    "time": "5 นาทีที่แล้ว",
+    "items": [
+      {
+        "name": "ข้าวมันไก่",
+        "quantity": 2,
+        "price": 50
+      },
+      {
+        "name": "ก๋วยเตี๋ยวเรือ",
+        "quantity": 1,
+        "price": 40
+      }
+    ]
+  },
+  {
+    "id": "T3_1701234567891",
+    "tableNumber": "T3",
+    "status": "ready",
+    "time": "1 นาทีที่แล้ว",
+    "items": [
+      {
+        "name": "ผัดไทยกุ้งสด",
+        "quantity": 1,
+        "price": 45
+      },
+      {
+        "name": "ข้าวไข่เจียว",
+        "quantity": 1,
+        "price": 45
+      }
+    ]
+  },
+  {
+    "id": "T5_1701234567892",
+    "tableNumber": "T5",
+    "status": "served",
+    "time": "15 นาทีที่แล้ว",
+    "items": [
+      {
+        "name": "ข้าวกะเพราหมูสับ",
+        "quantity": 3,
+        "price": 45
+      }
+    ]
+  },
+  {
+    "id": "T2_1701234567893",
+    "tableNumber": "T2",
+    "status": "preparing",
+    "time": "3 นาทีที่แล้ว",
+    "items": [
+      {
+        "name": "ก๋วยเตี๋ยวเรือ",
+        "quantity": 2,
+        "price": 40
+      }
+    ]
+  },
+  {
+    "id": "T4_1701234567894",
+    "tableNumber": "T4",
+    "status": "served",
+    "time": "20 นาทีที่แล้ว",
+    "items": [
+      {
+        "name": "ข้าวมันไก่",
+        "quantity": 1,
+        "price": 50
+      },
+      {
+        "name": "ผัดไทยกุ้งสด",
+        "quantity": 1,
+        "price": 45
+      }
+    ]
+  }
+]

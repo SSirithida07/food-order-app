@@ -1,0 +1,82 @@
+/* src/components/Login/Login.css */
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #5b92ff 0%, #b7cfff 100%);
+}
+
+.login-card {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.login-card h2 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.login-description {
+  color: #777;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.role-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+}
+
+.role-btn {
+  flex: 1;
+  padding: 18px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.role-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.customer-btn {
+  background: linear-gradient(45deg, #486cd1, #71a8fb);
+}
+
+.cashier-btn {
+  background: linear-gradient(45deg, #fb8d96, #fb5579);
+}
+.kitchen-btn {
+  background: linear-gradient(45deg, #f39c12, #f5a623);
+}
+
+.admin-btn {
+  background: linear-gradient(45deg, #27ae60, #2ecc71);
+}
+
+@media (max-width: 768px) {
+  .login-card {
+    padding: 30px 20px;
+  }
+  .role-buttons {
+    flex-direction: column;
+  }
+}

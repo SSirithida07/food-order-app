@@ -1,0 +1,139 @@
+.order-history-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-color: #f0f2f5;
+  min-height: calc(100vh - 70px); /* ปรับตามความสูงของ TopBar */
+  box-sizing: border-box;
+}
+
+.order-history-header {
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 20px;
+  /* เพิ่มการจัดตำแหน่งให้ปุ่มและหัวข้ออยู่ชิดขอบ */
+  justify-content: flex-start;
+  position: relative;
+}
+
+.order-history-header h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  background-color: #6a5acd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.back-button:hover {
+  background-color: #5d4aa0;
+  transform: translateY(-2px);
+}
+
+.clear-button {
+  position: absolute;
+  right: 0;
+  padding: 10px 15px;
+  font-size: 1rem;
+  background-color: #ff4d4f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.clear-button:hover {
+  background-color: #e63946;
+  transform: translateY(-2px);
+}
+
+.order-list {
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.order-card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+}
+
+.order-card h3 {
+  font-size: 1.5rem;
+  color: #444;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.order-card p {
+  font-size: 1rem;
+  color: #777;
+  margin: 0;
+}
+
+.order-items {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.order-item {
+  background-color: #f9f9f9;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 5px;
+  font-size: 1rem;
+  color: #555;
+}
+
+.no-history-text {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #888;
+  margin-top: 50px;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .order-history-container {
+    padding: 15px;
+  }
+  
+  .order-history-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .clear-button {
+    position: static;
+    margin-top: 10px;
+    align-self: flex-end;
+  }
+}

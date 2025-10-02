@@ -1,0 +1,198 @@
+/* src/components/Kitchen/Kitchen.css */
+
+.kitchen-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 40px 20px;
+}
+
+.kitchen-header {
+  text-align: center;
+  margin-bottom: 40px;
+  background-color: #ffcc80;
+  padding: 25px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 800px;
+}
+
+.kitchen-header h2 {
+  font-size: 2.8rem;
+  color: #a0522d;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.kitchen-header p {
+  color: #a0522d;
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+.order-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 30px;
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 20px;
+}
+
+.order-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+}
+
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.order-card-header h3 {
+  font-size: 1.4rem;
+  color: #333;
+  margin: 0;
+}
+
+.order-status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: white;
+  text-transform: capitalize;
+}
+
+.status-preparing {
+  background-color: #28a745;
+}
+
+.status-ready {
+  background-color: #007bff;
+}
+
+.status-served {
+  background-color: #6c757d;
+}
+
+.order-item-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.order-item-list li {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.order-time {
+  text-align: right;
+  font-size: 0.9rem;
+  color: #999;
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.action-button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out, transform 0.2s;
+}
+
+.action-button:hover {
+  background-color: #e68a00;
+  transform: translateY(-2px);
+}
+
+/* New styles for "no orders" message */
+.kitchen-no-orders-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+.kitchen-no-orders-card {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 600px;
+}
+
+.kitchen-no-orders-heading {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.kitchen-no-orders-text {
+  font-size: 1.1rem;
+  color: #777;
+}
+
+/* New style for no orders in a specific section */
+.no-orders-in-section {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #999;
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .kitchen-container {
+    padding: 20px 10px;
+  }
+  .kitchen-header {
+    padding: 20px;
+    margin-bottom: 30px;
+  }
+  .kitchen-header h2 {
+    font-size: 2rem;
+  }
+  .kitchen-header p {
+    font-size: 1rem;
+  }
+  .order-grid {
+    /* Updated for mobile view */
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .order-card {
+    /* Added to ensure cards take full width */
+    width: 80%;
+  }
+}

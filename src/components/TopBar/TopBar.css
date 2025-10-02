@@ -1,0 +1,166 @@
+/* src/components/TopBar/TopBar.css */
+
+.top-bar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  /* ปรับ Gradient ให้ดูมีมิติมากขึ้นและดูดีขึ้น */
+  background:  #5b92ff;
+  /* เพิ่มเงาให้ดูมีมิติและลอยขึ้น */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  color: white;
+}
+
+.top-bar-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin: 0;
+  letter-spacing: 1.5px;
+  /* ปรับเงาตัวอักษรให้ดูคมชัดขึ้น */
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+  color: #fff;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+/* ------------------ ไอคอนและปุ่มต่าง ๆ ------------------ */
+
+.cart-icon-wrapper,
+.icon-wrapper {
+  position: relative;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 50%;
+  background-color: transparent;
+  transition: background-color 0.3s ease-in-out, transform 0.2s, box-shadow 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-icon-wrapper:hover,
+.icon-wrapper:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1); /* ขยายใหญ่ขึ้นเมื่อ Hover */
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+.cart-icon,
+.history-icon,
+.account-icon {
+  font-size: 1.8rem;
+  color: #fff;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #ff5c5c;
+  color: white;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.85rem;
+  font-weight: bold;
+  border: 2px solid #fff;
+}
+
+/* ------------------ ข้อมูลผู้ใช้และปุ่ม Logout ------------------ */
+
+.account-info-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.account-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-size: 1.1rem;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.account-name {
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.logout-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff4d4f;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s, box-shadow 0.3s;
+}
+
+.logout-button:hover {
+  background-color: #e63946;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.logout-icon {
+  font-size: 1.2rem;
+}
+
+
+/* ------------------ Responsive ------------------ */
+
+@media (max-width: 768px) {
+  .top-bar-container {
+    padding: 10px 15px;
+  }
+
+  .top-bar-title {
+    font-size: 1.5rem;
+  }
+
+  .account-name {
+    display: none;
+  }
+
+  .logout-button span {
+    display: none;
+  }
+
+  .right-section {
+    gap: 15px;
+  }
+
+  .cart-icon-wrapper,
+  .icon-wrapper,
+  .account-info {
+    padding: 8px;
+  }
+
+  .cart-icon, .history-icon, .account-icon {
+    font-size: 1.5rem;
+  }
+
+  .logout-button {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+}

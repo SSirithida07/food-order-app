@@ -1,0 +1,64 @@
+.app-container {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  padding: 0;
+}
+
+.main-layout {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.menu-section {
+  flex: 1;
+}
+
+.cart-section {
+  width: 350px;
+  flex-shrink: 0;
+}
+
+/* สำหรับโหมด iPad และแท็บเล็ต */
+@media (max-width: 1024px) {
+  .main-layout {
+    flex-direction: column;
+    gap: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 20px;
+  }
+
+  .menu-section {
+    width: 100%;
+  }
+
+  .cart-section {
+    width: 100%;
+    min-width: unset;
+    position: fixed;
+    top: 60px;
+    right: 0;
+    height: calc(100vh - 60px);
+    overflow-y: auto;
+    box-shadow: -4px 0 8px rgba(0, 0, 0, 0.1);
+    background-color: #f0f2f5;
+    transition: transform 0.3s ease-in-out;
+    transform: translateX(100%);
+    z-index: 1500;
+  }
+
+  .cart-section.open {
+    transform: translateX(0);
+  }
+}
+
+/* สำหรับโหมดมือถือ */
+@media (max-width: 768px) {
+  .main-layout {
+    margin-top: 20px;
+  }
+}
